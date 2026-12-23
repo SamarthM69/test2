@@ -5,7 +5,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "student-demo-app"
-        PATH = "C:\\Users\\samar\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
+        PATH = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
     }
 
     stages {
@@ -18,7 +18,7 @@ pipeline {
      stage('2. Application Build & Test') {
     steps {
         echo "Verifying Python syntax..."
-        bat '"C:\Users\STUDENT\AppData\Local\Microsoft\WindowsApps\python.exe" -m py_compile app.py'
+        bat '"C:\\Users\\STUDENT\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe" -m py_compile app.py'
     }
 }
 
@@ -51,3 +51,5 @@ pipeline {
         }
     }
 }
+
+
